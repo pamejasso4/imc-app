@@ -1,0 +1,24 @@
+{
+  "name": "imc-app",
+  "version": "1.0.0",
+  "description": "app",
+  "homepage": "https://github.com/pamejasso4/imc-app#readme",
+  "bugs": {
+    "url": "https://github.com/pamejasso4/imc-app/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pamejasso4/imc-app.git"
+  },
+  "license": "ISC",
+  "author": "pam",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "dependencies": {
+    "electron": "^41.0.2"
+  }
+}
